@@ -121,3 +121,5 @@ From this single integer:
 ## License
 
 MIT License — see [LICENSE](LICENSE)
+
+[Support independent mathematical research](https://emergentphysicslab.com/sponsor)
